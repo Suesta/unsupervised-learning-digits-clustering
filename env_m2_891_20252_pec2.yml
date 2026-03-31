@@ -1,0 +1,14 @@
+name: env_m2_891_20252_pec2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - jupyter
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - seaborn
+  - pip
+  - pip:
+      - umap-learn==0.5.11
